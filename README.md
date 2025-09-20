@@ -24,6 +24,6 @@ Watch the step-by-step video tutorial for this project:
 
 <p align="center">
  <a href="https://www.youtube.com/watch?v=xsOZSfTU-II" target="_blank">
-  <img src="https://i9.ytimg.com/vi/xsOZSfTU-II/mqdefault.jpg?v=68cce21c&sqp=CKTEs8YG&rs=AOn4CLCs3kLJZTjLg3Z53MCj1BIzUpl9gw" width="320" alt="YouTube Video" />
+  <img src="https://img.youtube.com/vi/xsOZSfTU-II/hqdefault.jpg" width="320" alt="YouTube Video" />
  </a>
 </p>
